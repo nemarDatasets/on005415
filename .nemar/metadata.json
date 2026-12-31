@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Numbers",
-  "description": "Stereoelectroencephalography (sEEG) recordings from epilepsy patients at Oregon Health & Science University, collected while they were in the epilepsy monitoring unit awaiting seizures. Participants were presented with auditory and visual numerical stimuli, either symbolic (Arabic numerals and spoken numbers) or non-symbolic (dots and beeps). The dataset supports investigation of the neural representation of numerical quantity across modalities and formats.",
-  "methods_description": "Intracranial stereoelectroencephalography was recorded from epilepsy patients in the epilepsy monitoring unit while they viewed and heard symbolic (Arabic digits, spoken numbers) and non-symbolic (dot arrays, beeps) numerical stimuli.",
+  "description": "Stereoelectroencephalography (sEEG) recordings from epilepsy patients in the epilepsy monitoring unit at Oregon Health & Science University. Participants were presented with auditory and visual numbers, either symbolic (Arabic numerals and spoken numbers) or non-symbolic (dots and beeps). The dataset supports study of numerical cognition across modalities and notation formats.",
+  "methods_description": "Intracranial sEEG was recorded from epilepsy patients while they waited for seizures in the epilepsy monitoring unit. Stimuli were symbolic (Arabic numerals, spoken numbers) or non-symbolic (dot arrays, beeps) in visual and auditory modalities.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +15,7 @@
       "term": "stereoelectroencephalography"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "numerical cognition"
@@ -125,8 +125,7 @@
     ".volume",
     ".white",
     ".xfm",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "040fea3ee611960b14d0acb69a1b2b9484f1f0d8fc1d0d31c62d3163e9af72a3"
+  "source_hash": "d8bb6022c53b08ad414bdc4b476062a25c15379d2870868259a0d781acba1339"
 }
